@@ -10,9 +10,9 @@ The [Pareto distribution](https://en.wikipedia.org/wiki/Pareto_distribution) is 
 
 This project uses Python 3.15 and the most important packages are:
 
-* [Pandas](https://pandas.pydata.org/)
-* [Numpy](https://numpy.org/)
-* [matplotlib](https://pypi.org/project/matplotlib/)
+- [Pandas](https://pandas.pydata.org/)
+- [Numpy](https://numpy.org/)
+- [matplotlib](https://pypi.org/project/matplotlib/)
 
 ## Data
 
@@ -82,7 +82,7 @@ We can also check the evolution of every palyer moneys:
 
 In the [TODO.md](TODO.md) file you can find the list of tasks and ongoing activities.
 
-## Licensing and acknowledgements
+## Licensing and Acknowledgements
 
 Have a look at [LICENSE.md](LICENSE.md) and thanks [Dr Jordan B Peterson](https://www.jordanbpeterson.com/) for the wonderful lectures and the idea of this experiment.
 
